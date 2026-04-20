@@ -16,6 +16,11 @@
 * 다중 컨테이너 오케스트레이션 및 관리 (`Docker Compose`)
 * 실전 예제 구축 (WordPress + MySQL 구성)
 
+### 3. [도커 Nginx 로드 밸런싱 구축 (03_docker_load_balancing.md)](./03_docker_load_balancing.md)
+* 리버스 프록시 및 로드 밸런서 개념 (Nginx)
+* 다중 백엔드 컨테이너 분산 구성
+* Docker Compose를 활용한 트래픽 분산(Round-Robin) 테스트
+
 ## 💻 실습 환경
 - **Test OS**: Kali Linux (Debian 계열)
 - **Engine**: Docker Engine & Docker Compose 플러그인 필요
